@@ -65,6 +65,7 @@ class Site {
     this.labels = this.sections.map((sec, i) => (this.navBtns[i] ? this.navBtns[i].textContent.trim() : sec.getAttribute('aria-label') || ''));
     this.uiEls = Array.from(document.querySelectorAll('.ui'));
     this.counter = $('counter'); this.footLabel = $('foot-label'); this.progress = $('progress-fill');
+    this.hint = this.footLabel.textContent; // 'Scroll or drag →', already in the page's language
     this.prevBtn = $('prev'); this.nextBtn = $('next'); this.skipBtn = $('skip');
     this.navBtns.forEach((b) => b.addEventListener('click', () => this.goTo(+b.getAttribute('data-go'))));
     this.prevBtn.addEventListener('click', () => this.goTo(this.activeIdx - 1));
@@ -87,7 +88,7 @@ class Site {
     this.navBtns.forEach((b, i) => { if (i === a) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
     const pad = (x) => (x < 10 ? '0' : '') + x;
     this.counter.textContent = pad(a + 1) + ' / ' + pad(N);
-    this.footLabel.textContent = a === 0 ? 'Scroll or drag →' : this.labels[a];
+    this.footLabel.textContent = a === 0 ? this.hint : this.labels[a];
     this.progress.style.width = (((a + 1) / N) * 100).toFixed(2) + '%';
     this.prevBtn.disabled = a === 0;
     this.nextBtn.disabled = a === N - 1;
@@ -154,6 +155,10 @@ class Site {
     const el = this.root; if (!el) return;
     this.lastWheel = 0; this.acc = 0; this.locked = false;
     this.onWheel = (e) => {
+      // a panel taller than the screen scrolls first; the pages move once it reaches its end
+      const p = e.target.closest ? e.target.closest('.panel') : null;
+      if (p && this.skipped && Math.abs(e.deltaY) > Math.abs(e.deltaX) &&
+          (e.deltaY > 0 ? p.scrollTop + p.clientHeight < p.scrollHeight - 1 : p.scrollTop > 0)) return;
       e.preventDefault();
       if (!this.skipped) { this.skipIntro(); return; }
       const raw = Math.abs(e.deltaY) >= Math.abs(e.deltaX) ? e.deltaY : e.deltaX;
@@ -213,7 +218,7 @@ class Site {
     this.target = i * (this.W || 0);
     if (this.state.active !== i) this.setState({ active: i });
     const id = this.sections[i] && this.sections[i].id;
-    if (id && window.history && history.replaceState) history.replaceState(null, '', i === 0 ? location.pathname : '#' + id);
+    if (id && window.history && history.replaceState) history.replaceState(null, '', location.pathname + location.search + (i === 0 ? '' : '#' + id));
   }
 
   skipIntro() {

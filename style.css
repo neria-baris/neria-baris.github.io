@@ -172,3 +172,8 @@ footer {
   header button { font-size: 13px; padding: 0 3px; }
   #foot-label { display: none; }
 }
+
+/* ---- Hebrew: pages read right to left (the site still moves left to right) ---- */
+html[lang="he"] .panel { direction: rtl; }
+html[lang="he"] .entry[lang="en"], html[lang="en"] .entry[lang="he"] { display: none; }
+#lang-toggle span { font-family: 'IBM Plex Sans Hebrew', sans-serif; }

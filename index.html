@@ -12,6 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;700;900&family=Cormorant+Garamond:wght@300;400&family=IBM+Plex+Mono:wght@400&family=IBM+Plex+Sans+Hebrew:wght@400;500&display=swap">
 <link rel="stylesheet" href="style.css">
+<script src="lang.js" defer></script>
 <script src="site.js" defer></script>
 <script src="editor.js" defer></script>
 </head>
@@ -42,7 +43,7 @@
   <!-- 2 · ABOUT (black page) -->
   <section id="about" aria-label="About" class="page right">
     <article class="panel dark">
-      <div class="runhead"><h2>About</h2><span class="folio" aria-hidden="true">ב</span></div>
+      <div class="runhead"><h2 data-he="אודות">About</h2><span class="folio" aria-hidden="true">ב</span></div>
       <div class="about-cols">
         <div class="about-main">
           <p><span class="opening">[Word]</span>[First paragraph: who you are, and what you are working on now.]</p>
@@ -59,7 +60,7 @@
   <!-- 3 · WORK (white page) — one <a class="row"> per project -->
   <section id="work" aria-label="Work" class="page center">
     <article class="panel light wide">
-      <div class="runhead"><h2>Work</h2><span class="folio" aria-hidden="true">ג</span></div>
+      <div class="runhead"><h2 data-he="עבודות">Work</h2><span class="folio" aria-hidden="true">ג</span></div>
 
       <a class="row" href="#">
         <span class="row-num">א</span>
@@ -91,21 +92,30 @@
   <!-- 4 · WRITING (black page) — one <a class="entry"> per piece -->
   <section id="writing" aria-label="Writing" class="page left">
     <article class="panel dark narrow">
-      <div class="runhead"><h2>Writing</h2><span class="folio" aria-hidden="true">ד</span></div>
+      <div class="runhead"><h2 data-he="כתיבה">Writing</h2><span class="folio" aria-hidden="true">ד</span></div>
 
-      <a class="entry" href="#"><span class="entry-title">[Title]</span><span class="leader" aria-hidden="true"></span><span class="entry-venue">[Venue · Year]</span></a>
-      <a class="entry" href="#"><span class="entry-title">[Title]</span><span class="leader" aria-hidden="true"></span><span class="entry-venue">[Venue · Year]</span></a>
-      <a class="entry" href="#"><span class="entry-title">[Title]</span><span class="leader" aria-hidden="true"></span><span class="entry-venue">[Venue · Year]</span></a>
-      <a class="entry" href="#"><span class="entry-title">[Title]</span><span class="leader" aria-hidden="true"></span><span class="entry-venue">[Venue · Year]</span></a>
-      <a class="entry" href="#"><span class="entry-title">[Title]</span><span class="leader" aria-hidden="true"></span><span class="entry-venue">[Venue · Year]</span></a>
+      <a class="entry" lang="en" href="stories/hamador/"><span class="entry-title">The Debt Collection Department</span><span class="leader" aria-hidden="true"></span><span class="entry-venue">Shaatnez · 2022</span></a>
+      <a class="entry" lang="en" href="stories/halachot-golamim/"><span class="entry-title">Halachot of Golems</span><span class="leader" aria-hidden="true"></span><span class="entry-venue">Einat Prize · 2022</span></a>
+      <a class="entry" lang="en" href="stories/hadibug/"><span class="entry-title">The Dybbug</span><span class="leader" aria-hidden="true"></span><span class="entry-venue">Shaatnez · 2022</span></a>
+      <a class="entry" lang="en" href="stories/haprotokolim/"><span class="entry-title">The Protocols</span><span class="leader" aria-hidden="true"></span><span class="entry-venue">Shaatnez · 2022</span></a>
+      <a class="entry" lang="en" href="stories/mar-hamavet/"><span class="entry-title">The Bitterness of Death</span><span class="leader" aria-hidden="true"></span><span class="entry-venue">Shaatnez · 2022</span></a>
+      <a class="entry" lang="en" href="stories/russia-ukraine/"><span class="entry-title">The Russia–Ukraine War: The Real Story</span><span class="leader" aria-hidden="true"></span><span class="entry-venue">Shaatnez · 2022</span></a>
+      <a class="entry" lang="en" href="stories/pesel-pasal/"><span class="entry-title">Sculpture, Sculptor, Sculpting</span><span class="leader" aria-hidden="true"></span><span class="entry-venue">Shaatnez · 2021</span></a>
+      <a class="entry" lang="he" href="stories/hamador/he.html"><span class="entry-title">המדור לגביית חובות</span><span class="leader" aria-hidden="true"></span><span class="entry-venue">שעטנז · 2022</span></a>
+      <a class="entry" lang="he" href="stories/halachot-golamim/he.html"><span class="entry-title">הלכות גלמים</span><span class="leader" aria-hidden="true"></span><span class="entry-venue">פרס עינת · 2022</span></a>
+      <a class="entry" lang="he" href="stories/hadibug/he.html"><span class="entry-title">הדיבוג</span><span class="leader" aria-hidden="true"></span><span class="entry-venue">שעטנז · 2022</span></a>
+      <a class="entry" lang="he" href="stories/haprotokolim/he.html"><span class="entry-title">הפרוטוקולים</span><span class="leader" aria-hidden="true"></span><span class="entry-venue">שעטנז · 2022</span></a>
+      <a class="entry" lang="he" href="stories/mar-hamavet/he.html"><span class="entry-title">מר המוות</span><span class="leader" aria-hidden="true"></span><span class="entry-venue">שעטנז · 2022</span></a>
+      <a class="entry" lang="he" href="stories/russia-ukraine/he.html"><span class="entry-title">מלחמת רוסיה אוקראינה: הסיפור האמיתי</span><span class="leader" aria-hidden="true"></span><span class="entry-venue">שעטנז · 2022</span></a>
+      <a class="entry" lang="he" href="stories/pesel-pasal/he.html"><span class="entry-title">פֶּסֶל פַּסָּל, פיסול</span><span class="leader" aria-hidden="true"></span><span class="entry-venue">שעטנז · 2021</span></a>
     </article>
   </section>
 
   <!-- 5 · CONTACT (white page) -->
   <section id="contact" aria-label="Contact" class="page center">
     <article class="panel light">
-      <div class="runhead"><h2>Contact</h2><span class="folio" aria-hidden="true">ה</span></div>
-      <p class="small-label">Write to me</p>
+      <div class="runhead"><h2 data-he="צרו קשר">Contact</h2><span class="folio" aria-hidden="true">ה</span></div>
+      <p class="small-label" data-he="כתבו לי">Write to me</p>
       <a class="email" href="mailto:you@example.com">[email address]</a>
       <ul class="links">
         <li><a href="#">[First link]</a></li>
@@ -114,7 +124,7 @@
       </ul>
       <div class="colophon">
         <span>© [Year] Neria Baris</span>
-        <button type="button" id="replay">See the point again</button>
+        <button type="button" id="replay" data-he="לראות שוב את הנקודה">See the point again</button>
       </div>
     </article>
   </section>
@@ -128,11 +138,12 @@
 <header class="ui">
   <nav aria-label="Main">
     <ul>
-      <li><button type="button" data-go="0"><span>Home</span></button></li>
-      <li><button type="button" data-go="1"><span>About</span></button></li>
-      <li><button type="button" data-go="2"><span>Work</span></button></li>
-      <li><button type="button" data-go="3"><span>Writing</span></button></li>
-      <li><button type="button" data-go="4"><span>Contact</span></button></li>
+      <li><button type="button" data-go="0"><span data-he="בית">Home</span></button></li>
+      <li><button type="button" data-go="1"><span data-he="אודות">About</span></button></li>
+      <li><button type="button" data-go="2"><span data-he="עבודות">Work</span></button></li>
+      <li><button type="button" data-go="3"><span data-he="כתיבה">Writing</span></button></li>
+      <li><button type="button" data-go="4"><span data-he="צרו קשר">Contact</span></button></li>
+      <li><button type="button" id="lang-toggle" aria-label="Language"><span data-he="English">עברית</span></button></li>
     </ul>
   </nav>
 </header>
@@ -140,11 +151,11 @@
 <button type="button" id="logo" aria-label="Back to the beginning"><span id="logo-glyph">ה</span></button>
 
 <footer class="ui">
-  <div class="foot-left"><span id="counter">01 / 05</span><span id="foot-label">Scroll or drag →</span></div>
+  <div class="foot-left"><span id="counter">01 / 05</span><span id="foot-label" data-he="גללו או גררו →">Scroll or drag →</span></div>
   <div class="progress" aria-hidden="true"><div id="progress-fill"></div></div>
   <div class="foot-buttons">
-    <button type="button" id="prev" aria-label="Previous page">← Prev</button>
-    <button type="button" id="next" aria-label="Next page">Next →</button>
+    <button type="button" id="prev" aria-label="Previous page" data-he="← הקודם">← Prev</button>
+    <button type="button" id="next" aria-label="Next page" data-he="הבא →">Next →</button>
   </div>
 </footer>
 
