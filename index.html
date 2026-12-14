@@ -14,6 +14,7 @@
 <link rel="stylesheet" href="style.css">
 <script src="lang.js" defer></script>
 <script src="site.js" defer></script>
+<script src="tiny.js" defer></script>
 <script src="editor.js" defer></script>
 </head>
 <body>
@@ -108,6 +109,12 @@
       <a class="entry" lang="he" href="stories/mar-hamavet/he.html"><span class="entry-title">מר המוות</span><span class="leader" aria-hidden="true"></span><span class="entry-venue">שעטנז · 2022</span></a>
       <a class="entry" lang="he" href="stories/russia-ukraine/he.html"><span class="entry-title">מלחמת רוסיה אוקראינה: הסיפור האמיתי</span><span class="leader" aria-hidden="true"></span><span class="entry-venue">שעטנז · 2022</span></a>
       <a class="entry" lang="he" href="stories/pesel-pasal/he.html"><span class="entry-title">פֶּסֶל פַּסָּל, פיסול</span><span class="leader" aria-hidden="true"></span><span class="entry-venue">שעטנז · 2021</span></a>
+
+      <!-- a very short story at random; the stories are in stories/tiny.json -->
+      <div class="tiny" id="tiny" hidden>
+        <div class="tiny-head"><span class="tiny-label" data-he="סיפור קצר, באקראי">A very short story, at random</span><button type="button" id="tiny-next" data-he="עוד אחד">Another</button></div>
+        <p class="tiny-text" id="tiny-text"></p>
+      </div>
     </article>
   </section>
 

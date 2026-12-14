@@ -177,3 +177,14 @@ footer {
 html[lang="he"] .panel { direction: rtl; }
 html[lang="he"] .entry[lang="en"], html[lang="en"] .entry[lang="he"] { display: none; }
 #lang-toggle span { font-family: 'IBM Plex Sans Hebrew', sans-serif; }
+
+/* writing: the box that draws a very short story at random */
+.tiny { margin-top: 28px; padding-top: 16px; border-top: 1px solid #3d3d3d; }
+.tiny[hidden] { display: none; }
+.tiny-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.tiny-label { font-family: 'IBM Plex Sans Hebrew', sans-serif; font-size: 14px; color: #bdbdbd; }
+#tiny-next {
+  min-height: 40px; padding: 0 14px; background: transparent; color: #f2f2f2; border: 1px solid #f2f2f2; cursor: pointer;
+  font-family: 'IBM Plex Sans Hebrew', sans-serif; font-size: 13px;
+}
+.tiny-text { margin: 14px 0 0; font-size: 18px; line-height: 1.65; white-space: pre-line; min-height: 3.3em; }
