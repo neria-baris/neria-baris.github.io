@@ -175,7 +175,7 @@ footer {
 
 /* ---- Hebrew: pages read right to left (the site still moves left to right) ---- */
 html[lang="he"] .panel { direction: rtl; }
-html[lang="he"] .entry[lang="en"], html[lang="en"] .entry[lang="he"] { display: none; }
+html[lang="he"] .panel [lang="en"], html[lang="en"] .panel [lang="he"] { display: none; }
 #lang-toggle span { font-family: 'IBM Plex Sans Hebrew', sans-serif; }
 
 /* writing: the box that draws a very short story at random */
@@ -189,3 +189,13 @@ html[lang="he"] .entry[lang="en"], html[lang="en"] .entry[lang="he"] { display: 
 }
 .tiny-text { margin: 14px 0 0; font-size: 18px; line-height: 1.65; white-space: pre-line; min-height: 3.3em; }
 .tiny-media img { display: block; max-width: 100%; max-height: 320px; margin-top: 12px; border: 1px solid #3d3d3d; }
+
+/* blog */
+.blog-intro { margin: 0 0 20px; font-size: 19px; line-height: 1.6; }
+.blog-empty { margin: 0; color: #555555; font-family: 'IBM Plex Sans Hebrew', sans-serif; font-size: 15px; }
+
+/* contact, now on a black page */
+.panel.dark .email { border-bottom-color: #f2f2f2; }
+.panel.dark .small-label, .panel.dark .colophon { color: #bdbdbd; }
+.panel.dark .colophon { border-top-color: #3d3d3d; }
+.panel.dark #replay { color: #f2f2f2; }
